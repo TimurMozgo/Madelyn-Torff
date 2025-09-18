@@ -1,0 +1,313 @@
+:root {
+    --brand-yellow: #FDC435;
+    --bg-gray: #F9FAFF;
+    --bg-white: #FFFF;
+    --bg-line: #25282B;
+    --border-gray: #E8ECF4;
+    --font-high-emphasis: #25282B;
+    --font-medium-emphasis: #828282;
+    --font-low-emphasis: #9A9FA8;
+    --font-black: #333333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 4px;
+}
+
+body {
+    font-size: 4rem;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+    margin: 0;
+}
+
+/* page */
+
+/* Сброс */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+.page {
+  width: 1140px;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.logo {
+  font-family: "Comfortaa", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav__link {
+  font-family: "Comfortaa", sans-serif;
+  text-decoration: none;
+  font-weight: 600;
+  color: #222;
+  transition: 0.3s;
+}
+
+.nav__link:hover {
+  color: #f7a400;
+}
+
+/* ---------- First Display ---------- */
+.first-display {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.first-display__content {
+  grid-column: 1 / 6;
+}
+
+.first-display__bg {
+  grid-column: 7 / 13;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.section__label {
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+  color: #f7a400;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.title_h1 {
+  font-size: 42px;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.first-display__desc {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.first-display__actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #f7a400;
+  border: none;
+  color: #000;
+}
+
+.btn-primary:hover {
+  background: #e28f00;
+  color: #fff;
+}
+
+.btn-outline {
+  background: none;
+  border: 2px solid #000;
+  color: #000;
+}
+
+.btn-outline:hover {
+  background: #f7a400;
+  color: #fff;
+}
+
+/* ---------- Projects ---------- */
+.projects {
+  margin-bottom: 100px;
+}
+
+.title_h2 {
+  font-size: 35px;
+  margin-bottom: 40px;
+}
+
+.project__list {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ebeaea
+}
+
+.card img {
+  width: 50%;
+  border-radius: 8px;
+}
+
+.card__content {
+  width: 50%;
+}
+
+.card_direction_reverse {
+  flex-direction: row-reverse;
+}
+
+.card__title {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.card__desc {
+  margin-bottom: 18px;
+  color: var(--font-medium-emphasisz);
+}
+
+.btn_round {
+  border-radius: 30px;
+  background: none;
+  color: #000;
+  border: 2px solid #000;
+  padding: 10px 20px;
+}
+
+.btn_round:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* ---------- Contacts ---------- */
+.contacts {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fdfdfd;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.title_h2 {
+    position: relative;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.title_h2::after {
+  content: "";
+  display: block;
+  width: 60px;            /* длина линии */
+  height: 3px;            /* толщина */
+  background-color: var(--brand-yellow); /* или любой цвет */
+  margin: 8px auto 0;     /* по центру */
+  border-radius: 2px;
+}
+
+
+.form__field {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.field__name {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.field__input {
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid var(--border-gray);
+    padding: 8px 12px;
+    min-height: 40px;
+}
+
+.form__actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-contacts {
+    font-family: "Roboto", sans-serif;
+    padding: 12px 21px;
+    color: var(--font-black);
+    background-color: var(--brand-yellow);
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 500ms ease;
+}
+
+.btn-contacts:hover {
+    background-color: #000;
+    color: #ffff;
+}
+
+/* ---------- Footer ---------- */
+
+.socials {
+  display: flex;
+  justify-content: center; /* центрируем по горизонтали */
+  gap: 12px; /* расстояние между иконками */
+}
+
+.social__icon {
+  width: 30px;
+  height: 30px;
+}
+
+.copyright {
+    text-align: center;
+}
+
+
+
+
